@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "Hodge-Jacobi Topology Special Series Vol. II - Lean 4.36.0 Formal Verification Archive"
+message: "If you use this formal verification archive, please cite the Volume II preprint, companion software, and this Lean 4.36.0 archive."
+type: software
+authors:
+  - name: "AryaArunachalaAnanda Ghulam-e-Shah-e-Unmani"
+    affiliation: "BhutaDamaraSena R&D Labs / Aghora Abraham Global LLC"
+license: CC-BY-4.0
+version: "v2.4-Quad-Ratified"
+date-released: "2026-12-11"
+keywords:
+  - Lean 4
+  - Smith Normal Form
+  - K3 Lattice
+  - Hard Lefschetz
+  - Hodge-Riemann Bilinear Relations
+  - Calabi-Yau Threefold
+references:
+  - type: article
+    title: "Rational Hodge Cycles, Hard Lefschetz Splitting, K3 Intersection Lattices, Exact Smith Normal Form Cohomology, and String CY3 Reductions"
+    doi: 10.5281/zenodo.25043019
+  - type: software
+    title: "Hodge-Jacobi Topology Special Series Vol. II Companion Software"
+    doi: 10.5281/zenodo.25085865
+  - type: software
+    title: "Hodge-Jacobi Topology Special Series Vol. I - Lean 4.36.0 Formal Verification Archive"
+    doi: 10.5281/zenodo.25046523

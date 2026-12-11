@@ -1,0 +1,50 @@
+{
+  "title": "Hodge-Jacobi Topology Special Series Vol. II - Lean 4.36.0 Formal Verification Archive (v2.4-Quad-Ratified)",
+  "upload_type": "software",
+  "license": "cc-by-4.0",
+  "version": "v2.4-Quad-Ratified",
+  "publication_date": "2026-12-11",
+  "creators": [
+    {
+      "name": "Ghulam-e-Shah-e-Unmani, AryaArunachalaAnanda",
+      "affiliation": "BhutaDamaraSena R&D Labs / Aghora Abraham Global LLC"
+    }
+  ],
+  "description": "Mathlib-free Lean 4.36.0 / Lake 5.0 standalone formal verification archive (84/84 KERNEL_ONLY, 0 sorry, 0 Classical.choice, 0 native_decide) for Hodge-Jacobi Topology Special Series Vol. II (v2.4-Quad-Ratified).",
+  "keywords": [
+    "Lean 4.36.0",
+    "KERNEL_ONLY",
+    "Smith Normal Form",
+    "K3 Lattice",
+    "Hard Lefschetz",
+    "Hodge-Riemann Positivity",
+    "Calabi-Yau Threefold"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25043019",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25085865",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25046523",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25009624",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24883898",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}
